@@ -1,0 +1,22 @@
+Columns: 10 (0-4 main, 5,6 thumb cluster, 7-9 individual keys)
+Rows: 5 (0-2 main, 3,4 thumb cluster[the 3 individual column keys are on row 3])
+MCU board: RPI 2040 clone, black, 30 GPIO pins
+Wiring:
+Column - GPIO num
+0 - 29
+1 - 2
+2 - 4
+3 - 5
+4 - 7
+5 - 16
+6 - 18
+7 - 17
+8 - 15
+9 - 9
+
+Row - GPIO num
+0 - 11
+1 - 10
+2 - 12
+3 - 13
+4 - 14
